@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ban Huu Bang - Data Engineer portfolio focused on ETL pipelines, data quality, Reverse ETL, analytics, and data platform development."
+    />
+    <title>Ban Huu Bang | Data Engineer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ban Huu Bang home">
+        <span class="brand-mark">B</span>
+        <span>Ban Huu Bang</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/data-platform-hero.png" alt="" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Final-year Information Systems Student</p>
+          <h1 id="hero-title">Data Engineer building reliable pipelines and business-ready analytics.</h1>
+          <p class="hero-copy">
+            I work across ETL pipelines, data quality validation, Reverse ETL workflows, API-driven
+            data platforms, and analytics dashboards.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="assets/BanHuuBang_CV.pdf" target="_blank" rel="noreferrer">
+              Download CV
+            </a>
+          </div>
+          <dl class="hero-facts" aria-label="Profile highlights">
+            <div>
+              <dt>Focus</dt>
+              <dd>Data Engineering</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Thu Duc, Ho Chi Minh City</dd>
+            </div>
+            <div>
+              <dt>GPA</dt>
+              <dd>3.3 / 4.0</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section intro-grid" aria-label="Profile summary">
+        <div>
+          <p class="section-kicker">About</p>
+          <h2>Data platform mindset with hands-on delivery habits.</h2>
+        </div>
+        <div class="intro-copy">
+          <p>
+            I am a final-year Information Systems student at University of Science, VNU-HCM,
+            seeking Data Engineer or Data Platform Engineer roles.
+          </p>
+          <p>
+            My work combines Python, SQL, PostgreSQL, Docker, Airflow, REST APIs, data quality
+            checks, integration testing, and dashboard-ready data modeling.
+          </p>
+        </div>
+      </section>
+
+      <section class="section metrics" aria-label="Core capabilities">
+        <article>
+          <span>01</span>
+          <h3>Pipeline Development</h3>
+          <p>Build ETL flows from API extraction to PostgreSQL loading and curated storage layers.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Data Quality</h3>
+          <p>Validate not-null, unique, accepted-values, and range rules through integration tests.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Analytics Delivery</h3>
+          <p>Model clean datasets and Power BI dashboards for revenue, cost, profit, and retention.</p>
+        </article>
+      </section>
+
+      <section class="section split" id="experience">
+        <div class="section-heading">
+          <p class="section-kicker">Experience</p>
+          <h2>Data Platform Experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div>
+              <h3>AI-assisted ingestion pipeline recommendations</h3>
+              <p>
+                Developed and tested metadata-driven context loading, prompt templates, request
+                handlers, and backend workflow integration for data platform capabilities.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div>
+              <h3>Data quality and Reverse ETL validation</h3>
+              <p>
+                Participated in validation for common data quality rules and tested Reverse ETL
+                export execution across full-refresh and append modes.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div>
+              <h3>Team engineering workflow</h3>
+              <p>
+                Worked with PostgreSQL, Docker, MinIO, Spark-based integration environments, REST
+                APIs, Swagger/OpenAPI documentation, Git Flow, pull requests, rebase, and reviews.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading wide">
+          <p class="section-kicker">Projects</p>
+          <h2>Selected Data Work</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Jan 2026 - Mar 2026</span>
+              <span>Data Engineer</span>
+            </div>
+            <h3>Crypto Data Pipeline with Apache Airflow</h3>
+            <p>
+              Automated ETL pipeline that collects cryptocurrency market data from the CoinGecko
+              API, transforms raw responses with Pandas, and loads structured records into PostgreSQL.
+            </p>
+            <ul class="project-points">
+              <li>Orchestrated scheduled extraction, transformation, and loading with Airflow.</li>
+              <li>Stored raw and processed datasets in AWS S3-style landing and curated layers.</li>
+              <li>Containerized the workflow with Docker and added logging for reproducibility.</li>
+            </ul>
+            <div class="tags">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>PostgreSQL</span>
+              <span>Airflow</span>
+              <span>Docker</span>
+              <span>AWS S3</span>
+            </div>
+            <a class="text-link" href="https://github.com/huubang123/crypto_etl_project" target="_blank" rel="noreferrer">
+              View repository
+            </a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">
+              <span>Feb 2026 - Mar 2026</span>
+              <span>Data Analyst</span>
+            </div>
+            <h3>Sales & Customer Insights Dashboard</h3>
+            <p>
+              End-to-end BI solution for analyzing sales performance and customer behavior across
+              product lines and distribution channels.
+            </p>
+            <ul class="project-points">
+              <li>Cleaned, transformed, and aggregated raw data into analytical datasets.</li>
+              <li>Designed metrics for revenue, cost, profit, and customer retention.</li>
+              <li>Built Power BI views for segment performance, funnel behavior, and pricing decisions.</li>
+            </ul>
+            <div class="tags">
+              <span>Power BI</span>
+              <span>SQL</span>
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>Data Modeling</span>
+              <span>ETL</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading">
+          <p class="section-kicker">Skills</p>
+          <h2>Technical Toolkit</h2>
+        </div>
+        <div class="skills-grid">
+          <article>
+            <h3>Programming</h3>
+            <p>Python, SQL</p>
+          </article>
+          <article>
+            <h3>Databases</h3>
+            <p>PostgreSQL, MySQL</p>
+          </article>
+          <article>
+            <h3>Data Engineering</h3>
+            <p>ETL/ELT, Data Modeling, Star Schema, Warehousing, Data Quality, Reverse ETL</p>
+          </article>
+          <article>
+            <h3>Analytics</h3>
+            <p>Data Cleaning, EDA, Dashboarding, Power BI, Pandas, NumPy</p>
+          </article>
+          <article>
+            <h3>Platform</h3>
+            <p>Data Ingestion, API Integration, REST APIs, Integration Testing</p>
+          </article>
+          <article>
+            <h3>Tools</h3>
+            <p>Apache Airflow, Docker, Git, Linux, Postman, AWS S3, MinIO</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section education">
+        <div>
+          <p class="section-kicker">Education</p>
+          <h2>University of Science, VNU-HCM</h2>
+          <p>Information Technology, Major in Information Systems</p>
+        </div>
+        <div class="education-card">
+          <span>Sep 2022 - Present</span>
+          <strong>GPA 3.3 / 4.0</strong>
+          <span>VSTEP B2, 2025</span>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <p class="section-kicker">Contact</p>
+        <h2>Open to Data Engineer and Data Platform Engineer opportunities.</h2>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:banhuubang01@gmail.com">banhuubang01@gmail.com</a>
+          <a class="button secondary" href="tel:+84367824086">0367 824 086</a>
+          <a class="button secondary" href="https://github.com/huubang123" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Ban Huu Bang</span>
+      <span>Data Engineer | Data Analyst | Data Platform Engineer</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
